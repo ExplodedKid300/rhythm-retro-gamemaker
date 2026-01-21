@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"font_licence",
+  "name":"font_licence",
+  "parent":{
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

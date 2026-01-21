@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"modeSprites_licence",
+  "name":"modeSprites_licence",
+  "parent":{
+    "name":"Modes",
+    "path":"folders/Sprites/Modes.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
