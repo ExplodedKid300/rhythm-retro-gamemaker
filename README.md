@@ -1,1 +1,1 @@
-notes/README/README.txt
+../notes/README/README.txt
