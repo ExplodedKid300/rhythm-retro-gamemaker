@@ -1,7 +1,7 @@
 /// @DnDAction : YoYo Games.Common.Temp_Variable
 /// @DnDVersion : 1
 /// @DnDHash : 13B22B57
-/// @DnDInput : 9
+/// @DnDInput : 11
 /// @DnDArgument : "var" "md"
 /// @DnDArgument : "value" """"
 /// @DnDArgument : "var_1" "mu"
@@ -9,7 +9,7 @@
 /// @DnDArgument : "var_2" "m"
 /// @DnDArgument : "value_2" "1"
 /// @DnDArgument : "var_3" "s"
-/// @DnDArgument : "value_3" "10000"
+/// @DnDArgument : "value_3" "string(round(lerpScore))"
 /// @DnDArgument : "var_4" "v"
 /// @DnDArgument : "value_4" "100"
 /// @DnDArgument : "var_5" "t"
@@ -20,15 +20,21 @@
 /// @DnDArgument : "value_7" "global.modeCol1[currentMode]"
 /// @DnDArgument : "var_8" "c2"
 /// @DnDArgument : "value_8" "global.modeCol2[currentMode]"
+/// @DnDArgument : "var_9" "mo"
+/// @DnDArgument : "value_9" """"
+/// @DnDArgument : "var_10" "mt"
+/// @DnDArgument : "value_10" "["", " - Autoplay", " - Watch"]"
 var md = "";
 var mu = "";
 var m = 1;
-var s = 10000;
+var s = string(round(lerpScore));
 var v = 100;
 var t = "";
 var u = "";
 var c1 = global.modeCol1[currentMode];
 var c2 = global.modeCol2[currentMode];
+var mo = "";
+var mt = ["", " - Autoplay", " - Watch"];
 
 /// @DnDAction : YoYo Games.Common.Temp_Variable
 /// @DnDVersion : 1
@@ -80,17 +86,31 @@ var t = "DragonForce - Through The Fire and The Flames";
 /// @DnDAction : YoYo Games.Common.Temp_Variable
 /// @DnDVersion : 1
 /// @DnDHash : 276F86B5
-/// @DnDArgument : "var" "u"
+/// @DnDArgument : "var" "un"
 /// @DnDArgument : "value" ""ExplodedKid""
-var u = "ExplodedKid";
+var un = "ExplodedKid";
+
+/// @DnDAction : YoYo Games.Common.Temp_Variable
+/// @DnDVersion : 1
+/// @DnDHash : 53872EB6
+/// @DnDArgument : "var" "mo"
+/// @DnDArgument : "value" "mt[obj_paddle.test]"
+var mo = mt[obj_paddle.test];
+
+/// @DnDAction : YoYo Games.Common.Temp_Variable
+/// @DnDVersion : 1
+/// @DnDHash : 77474A25
+/// @DnDArgument : "var" "u"
+/// @DnDArgument : "value" "$"{un}{mo}""
+var u = $"{un}{mo}";
 
 /// @DnDAction : YoYo Games.Common.Temp_Variable
 /// @DnDVersion : 1
 /// @DnDHash : 45A7DF1F
 /// @DnDComment : Score Text
 /// @DnDArgument : "var" "s"
-/// @DnDArgument : "value" "string_format(playerScore, 10, 0)"
-var s = string_format(playerScore, 10, 0);
+/// @DnDArgument : "value" "string_format(lerpScore, 10, 0)"
+var s = string_format(lerpScore, 10, 0);
 
 /// @DnDAction : YoYo Games.Common.Variable
 /// @DnDVersion : 1
@@ -139,11 +159,11 @@ draw_set_colour(c1 & $ffffff);draw_set_alpha(1);
 /// @DnDVersion : 1
 /// @DnDHash : 129415B8
 /// @DnDArgument : "x" "50"
-/// @DnDArgument : "y" "30"
+/// @DnDArgument : "y" "35"
 /// @DnDArgument : "xscale" "3"
 /// @DnDArgument : "yscale" "3"
 /// @DnDArgument : "caption" "mu"
-draw_text_transformed(50, 30, string(mu) + "", 3, 3, 0);
+draw_text_transformed(50, 35, string(mu) + "", 3, 3, 0);
 
 /// @DnDAction : YoYo Games.Drawing.Draw_Value_Transformed
 /// @DnDVersion : 1
@@ -159,11 +179,11 @@ draw_text_transformed(50, 750, string(md) + "", 3, 3, 0);
 /// @DnDVersion : 1
 /// @DnDHash : 0A83CB6E
 /// @DnDArgument : "x" "50"
-/// @DnDArgument : "y" "680"
+/// @DnDArgument : "y" "683"
 /// @DnDArgument : "xscale" "2"
 /// @DnDArgument : "yscale" "2"
 /// @DnDArgument : "caption" "string_upper(t)"
-draw_text_transformed(50, 680, string(string_upper(t)) + "", 2, 2, 0);
+draw_text_transformed(50, 683, string(string_upper(t)) + "", 2, 2, 0);
 
 /// @DnDAction : YoYo Games.Drawing.Draw_Value_Transformed
 /// @DnDVersion : 1
@@ -197,11 +217,11 @@ draw_text_transformed(1326, 750, string($"{v} x {m}") + "", 3, 3, 0);
 /// @DnDVersion : 1
 /// @DnDHash : 7B53C993
 /// @DnDArgument : "x" "1326"
-/// @DnDArgument : "y" "30"
+/// @DnDArgument : "y" "35"
 /// @DnDArgument : "xscale" "3"
 /// @DnDArgument : "yscale" "3"
 /// @DnDArgument : "caption" "s"
-draw_text_transformed(1326, 30, string(s) + "", 3, 3, 0);
+draw_text_transformed(1326, 35, string(s) + "", 3, 3, 0);
 
 /// @DnDAction : YoYo Games.Drawing.Draw_Sprite_Transformed
 /// @DnDVersion : 1
@@ -235,12 +255,12 @@ draw_sprite_ext(Sprite9, 0, 50, 700, 127, 2, 0, c1 & $ffffff, 1);
 /// @DnDComment : Mode Up Bar
 /// @DnDArgument : "x" "53"
 /// @DnDArgument : "y" "63"
-/// @DnDArgument : "xscale" "126.4 * (modeUpVal/global.modeUpVals[currentMode])"
+/// @DnDArgument : "xscale" "displayModeUpWidth"
 /// @DnDArgument : "yscale" "1.4"
 /// @DnDArgument : "sprite" "Sprite9"
 /// @DnDArgument : "col" "c2"
 /// @DnDSaveInfo : "sprite" "Sprite9"
-draw_sprite_ext(Sprite9, 0, 53, 63, 126.4 * (modeUpVal/global.modeUpVals[currentMode]), 1.4, 0, c2 & $ffffff, 1);
+draw_sprite_ext(Sprite9, 0, 53, 63, displayModeUpWidth, 1.4, 0, c2 & $ffffff, 1);
 
 /// @DnDAction : YoYo Games.Drawing.Draw_Sprite_Transformed
 /// @DnDVersion : 1
@@ -248,9 +268,9 @@ draw_sprite_ext(Sprite9, 0, 53, 63, 126.4 * (modeUpVal/global.modeUpVals[current
 /// @DnDComment : Mode Down Bar
 /// @DnDArgument : "x" "53"
 /// @DnDArgument : "y" "703"
-/// @DnDArgument : "xscale" "126.4 * (modeDownVal/global.modeDownVals[currentMode])"
+/// @DnDArgument : "xscale" "displayModeDownWidth"
 /// @DnDArgument : "yscale" "1.4"
 /// @DnDArgument : "sprite" "Sprite9"
 /// @DnDArgument : "col" "c2"
 /// @DnDSaveInfo : "sprite" "Sprite9"
-draw_sprite_ext(Sprite9, 0, 53, 703, 126.4 * (modeDownVal/global.modeDownVals[currentMode]), 1.4, 0, c2 & $ffffff, 1);
+draw_sprite_ext(Sprite9, 0, 53, 703, displayModeDownWidth, 1.4, 0, c2 & $ffffff, 1);

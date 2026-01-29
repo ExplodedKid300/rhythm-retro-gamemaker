@@ -1,0 +1,40 @@
+{
+	"song" : "songName",
+	"songUnicode" : "songName",
+	"artist" : "artistName",
+	"artistUnicode" : "artistName",
+	"internal" : "gamemakerAssetName",
+	"chartCreator" : "Name",
+	"difficulty" : "Difficulty Name",
+	"difficultyValue" : 0,
+	"offset" : 0,
+	"seed" : 0,
+	"bpms" : [
+		{
+			"row" : 0,
+			"bpm" : 120.0
+		}
+	],
+	"dots" : [
+		{
+			"row" : 1,
+			"pos" : 0,
+			"type" : "normal"
+		},
+		{
+			"row" : 1,
+			"pos" : 0,
+			"type" : "trail"
+		},
+		{
+			"row" : 1,
+			"pos" : 0,
+			"type" : "chaosStart"
+		},
+		{
+			"row" : 1,
+			"pos" : 0,
+			"type" : "chaosEnd"
+		}
+	]
+}

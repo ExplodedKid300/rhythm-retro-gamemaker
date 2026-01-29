@@ -1,18 +1,18 @@
 {
   "$GMSound":"v2",
-  "%Name":"mus_TtFatF",
+  "%Name":"audio",
   "audioGroupId":{
-    "name":"Music",
-    "path":"audiogroups/Music",
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
   },
   "bitDepth":1,
-  "channelFormat":1,
-  "compression":2,
+  "channelFormat":0,
+  "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":300.14114,
+  "duration":441.62613,
   "exportDir":"",
-  "name":"mus_TtFatF",
+  "name":"audio",
   "parent":{
     "name":"Music",
     "path":"folders/Sounds/Music.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_TtFatF.mp3",
+  "soundFile":"audio.mp3",
   "volume":1.0,
 }

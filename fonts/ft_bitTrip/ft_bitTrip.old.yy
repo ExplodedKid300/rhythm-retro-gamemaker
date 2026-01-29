@@ -1,7 +1,7 @@
 {
   "$GMFont":"",
   "%Name":"ft_bitTrip",
-  "AntiAlias":1,
+  "AntiAlias":0,
   "applyKerning":0,
   "ascender":12,
   "ascenderOffset":0,
@@ -108,7 +108,7 @@
     "125":{"character":125,"h":14,"offset":0,"shift":11,"w":9,"x":88,"y":18,},
     "126":{"character":126,"h":14,"offset":0,"shift":14,"w":12,"x":74,"y":18,},
     "127":{"character":127,"h":14,"offset":0,"shift":14,"w":12,"x":105,"y":34,},
-    "9647":{"character":9647,"h":14,"offset":3,"shift":16,"w":10,"x":168,"y":66,},
+    "9647":{"character":9647,"h":14,"offset":3,"shift":16,"w":9,"x":168,"y":66,},
   },
   "hinting":0,
   "includeTTF":false,
